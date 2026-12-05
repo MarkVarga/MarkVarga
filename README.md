@@ -1,6 +1,6 @@
 # Hi, I'm Mark Levente Varga 👋
 
-**Senior Software Engineer** · React · TypeScript · Go · Node.js · C#/.NET · AI-Native Engineering  
+**Senior Software Engineer** · **Creator of [Mango Editor](https://github.com/MarkVarga/mango-editor)** · React · TypeScript · Go · Node.js · C#/.NET  
 📍 Budapest, Hungary · EU & Brazil Work Authorization  
 🌐 [markvarga.github.io](https://markvarga.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/markleventevarga/) · ✉️ [vargamarklevente@gmail.com](mailto:vargamarklevente@gmail.com)
 
