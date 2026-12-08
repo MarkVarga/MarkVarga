@@ -20,7 +20,7 @@
 - **Embedded PTY/VT Agents (`Alt+3`)**: pure-Go cross-platform terminals (`xpty` + `vt`) with auto-detected presets (Claude Code, Codex, OpenCode, Antigravity, Aider, Shell), live waiting-for-input alerts (`3 Agents (N · K!)`), `Ctrl+K` Which-Key inside running terminals, and a `Ctrl+K Tab` session switcher.
 - **ARKAW Mode (*Agents Running Keep AWake*)**: native OS sleep/screen prevention (`SetThreadExecutionState`, `caffeinate`, `systemd-inhibit`, `termux-wake-lock`) while agents are running, with 15s grace auto-release.
 - **Zero-modal ergonomics & full mouse support**: familiar shortcuts (`Ctrl+S/Z/Y/C/X/V`), live `Ctrl+K` Which-Key menu, and click/drag/scroll across all 3 workspaces.
-- **Cross-platform static binary**: Linux, macOS, Windows, and Android/Termux ([Download `v0.5.0`](https://github.com/MarkVarga/mango-editor/releases/tag/v0.5.0)).
+- **Cross-platform static binary**: Linux, macOS, Windows, and Android/Termux ([Download `v0.5.1`](https://github.com/MarkVarga/mango-editor/releases/tag/v0.5.1)).
 
 ---
 
