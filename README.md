@@ -8,18 +8,19 @@
 
 ## 🥭 Featured Project — [Mango Editor (`mg`)](https://github.com/MarkVarga/mango-editor)
 
-> **A fast, zero-modal terminal IDE written in pure Go (`CGO_ENABLED=0`) — ~22 MB RAM, ~11 MB static binary, instant startup.**
+> **A fast, zero-modal terminal IDE for code, Git, and AI coding agents — written in pure Go (`CGO_ENABLED=0`), instant startup, single static binary.**
 
 <p align="center">
   <a href="https://github.com/MarkVarga/mango-editor">
-    <img src="https://raw.githubusercontent.com/MarkVarga/mango-editor/main/docs/assets/preview-themes.png" alt="Mango Editor — Midnight Dusk (Dark) & Sunlit Parchment (Light)" width="880" />
+    <img src="https://raw.githubusercontent.com/MarkVarga/mango-editor/main/docs/assets/demo-v0.5.0.gif" alt="Mango Editor v0.5.0 — Editor, Magit-style Git, Embedded PTY Agents & ARKAW Mode" width="880" />
   </a>
 </p>
 
-- **Zero-modal ergonomics**: familiar shortcuts (`Ctrl+S/Z/Y/C/X/V`) + live 3-column `Ctrl+K` Which-Key menu.
-- **Jump Mode (`Ctrl+K j`)**: 2-letter home-row labels on every visible word — append `j` to jump or `s` to select inclusively through the target word.
-- **Full multi-server LSP**: completion with snippets, hover, go-to-definition, find references, rename, code actions, document formatting, and Spacemacs-style diagnostics navigation.
-- **Cross-platform static binary**: Linux, macOS, Windows, and Android/Termux ([Download `v0.3.0`](https://github.com/MarkVarga/mango-editor/releases/tag/v0.3.0)).
+- **3-tab zero-clutter workspace (`Alt+1/2/3`)**: **Editor** (split panes, Jump Mode `Ctrl+K j`, multi-server LSP + snippets, project switcher `Ctrl+K P`), **Git** (Magit-inspired inline diffs, file/hunk/line staging, commits, branches, gutter diff signs), and **Agents & Terminals**.
+- **Embedded PTY/VT Agents (`Alt+3`)**: pure-Go cross-platform terminals (`xpty` + `vt`) with auto-detected presets (Claude Code, Codex, OpenCode, Antigravity, Aider, Shell), live waiting-for-input alerts (`3 Agents (N · K!)`), `Ctrl+K` Which-Key inside running terminals, and a `Ctrl+K Tab` session switcher.
+- **ARKAW Mode (*Agents Running Keep AWake*)**: native OS sleep/screen prevention (`SetThreadExecutionState`, `caffeinate`, `systemd-inhibit`, `termux-wake-lock`) while agents are running, with 15s grace auto-release.
+- **Zero-modal ergonomics & full mouse support**: familiar shortcuts (`Ctrl+S/Z/Y/C/X/V`), live `Ctrl+K` Which-Key menu, and click/drag/scroll across all 3 workspaces.
+- **Cross-platform static binary**: Linux, macOS, Windows, and Android/Termux ([Download `v0.5.0`](https://github.com/MarkVarga/mango-editor/releases/tag/v0.5.0)).
 
 ---
 
