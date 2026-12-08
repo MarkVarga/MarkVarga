@@ -16,11 +16,11 @@
   </a>
 </p>
 
-- **3-tab zero-clutter workspace (`Alt+1/2/3`)**: **Editor** (split panes, Jump Mode `Ctrl+K j`, multi-server LSP + snippets, project switcher `Ctrl+K P`), **Git** (Magit-inspired inline diffs, file/hunk/line staging, commits, branches, gutter diff signs), and **Agents & Terminals**.
+- **3-tab zero-clutter workspace (`Alt+1/2/3`)**: **Editor** (split panes, `Ctrl+K S` syntax-tree Smart Expand/Shrink Selection, Jump Mode `Ctrl+K j`, viewport-scoped highlighting for 25k+ line files, multi-server LSP + snippets, project switcher `Ctrl+K P`), **Git** (Magit-inspired inline diffs, file/hunk/line staging, commits, branches, gutter diff signs), and **Agents & Terminals**.
 - **Embedded PTY/VT Agents (`Alt+3`)**: pure-Go cross-platform terminals (`xpty` + `vt`) with auto-detected presets (Claude Code, Codex, OpenCode, Antigravity, Aider, Shell), live waiting-for-input alerts (`3 Agents (N · K!)`), `Ctrl+K` Which-Key inside running terminals, and a `Ctrl+K Tab` session switcher.
 - **ARKAW Mode (*Agents Running Keep AWake*)**: native OS sleep/screen prevention (`SetThreadExecutionState`, `caffeinate`, `systemd-inhibit`, `termux-wake-lock`) while agents are running, with 15s grace auto-release.
-- **Zero-modal ergonomics & full mouse support**: familiar shortcuts (`Ctrl+S/Z/Y/C/X/V`), live `Ctrl+K` Which-Key menu, and click/drag/scroll across all 3 workspaces.
-- **Cross-platform static binary**: Linux, macOS, Windows, and Android/Termux ([Download `v0.5.1`](https://github.com/MarkVarga/mango-editor/releases/tag/v0.5.1)).
+- **Zero-modal ergonomics & full mouse support**: familiar shortcuts (`Ctrl+S/Z/Y/C/X/V`), live `Ctrl+K` Which-Key menu, sticky visual column, and click/drag/scroll across all 3 workspaces.
+- **Cross-platform static binary**: Linux, macOS, Windows, and Android/Termux — `go install github.com/MarkVarga/mango-editor/cmd/mg@latest` or [Download `v0.9.0` (RC)](https://github.com/MarkVarga/mango-editor/releases/tag/v0.9.0).
 
 ---
 
