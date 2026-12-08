@@ -6,13 +6,13 @@
 
 ---
 
-## 🥭 Featured Project — [Mango Editor (`mg`)](https://github.com/MarkVarga/mango-editor)
+## 🥭 Featured Project — [Mango Editor (`mg`)](https://github.com/MarkVarga/mango-editor) · [Website](https://markvarga.github.io/mango-editor/)
 
 > **A fast, zero-modal terminal IDE for code, Git, and AI coding agents — written in pure Go (`CGO_ENABLED=0`), instant startup, single static binary.**
 
 <p align="center">
   <a href="https://github.com/MarkVarga/mango-editor">
-    <img src="https://raw.githubusercontent.com/MarkVarga/mango-editor/main/docs/assets/demo-v0.5.0.gif" alt="Mango Editor v0.5.0 — Editor, Magit-style Git, Embedded PTY Agents & ARKAW Mode" width="880" />
+    <img src="https://raw.githubusercontent.com/MarkVarga/mango-editor/main/docs/assets/demo-v0.9.0.gif" alt="Mango Editor v0.9.0 — Editor, Smart Select, Magit-style Git, Embedded PTY Agents & ARKAW Mode" width="880" />
   </a>
 </p>
 
